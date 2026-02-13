@@ -1,0 +1,40 @@
+{
+  "campos": [
+    {
+      "nome": "Jefferson Rocha da silva",
+      "email": "jeffersonrochadasilva@gmail.comghf",
+      "avatar": "Designer UI/UX",
+      "id": "1"
+    },
+    {
+      "nome": "mateus da silva santos",
+      "email": "mateusdasilvasantos@gmail.com",
+      "avatar": "JR",
+      "id": 2
+    },
+    {
+      "nome": "maria gonsalves godoi",
+      "email": "mariagonsalvesgodoi@gmail.com",
+      "avatar": "JR",
+      "id": 3
+    },
+    {
+      "nome": "gustavo vieira de sirqueira",
+      "email": "gustavovieiradesirqueira@gmail.com",
+      "avatar": "JR",
+      "id": 4
+    },
+    {
+      "nome": "joão da silva machado",
+      "email": "joaodasilvamachado@gmail.com",
+      "avatar": "JR",
+      "id": 5
+    },
+    {
+      "nome": "juliano godoi mais um",
+      "email": "julianogodoi@gmail.com.br",
+      "avatar": "Designer UI/UX",
+      "id": "6"
+    }
+  ]
+}
